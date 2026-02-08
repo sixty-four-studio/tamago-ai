@@ -2003,7 +2003,7 @@ function StatSlider({ label, value, onChange, color }) {
   return (
     <div style={{ marginBottom: 14 }}>
       <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 4 }}>
-        <span style={{ fontFamily: "monospace", fontSize: 11, color: "#9a8b7d", letterSpacing: 1 }}>{label}</span>
+        <span style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8", letterSpacing: 1 }}>{label}</span>
         <span style={{ fontFamily: "monospace", fontSize: 11, color, fontWeight: 700 }}>{value}/10</span>
       </div>
       <div style={{ position: "relative", height: 22, display: "flex", alignItems: "center" }}>
@@ -2684,29 +2684,29 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         .t-btn.green{border-color:#44ff8844;color:#44ff88}.t-btn.green:hover:not(:disabled){border-color:#44ff88;box-shadow:0 0 20px #44ff8833}
         .t-btn.blue{border-color:#6bc5f744;color:#6bc5f7}.t-btn.blue:hover:not(:disabled){border-color:#6bc5f7;box-shadow:0 0 20px #6bc5f733}
         .t-btn.sm{padding:6px 14px;font-size:10px;letter-spacing:1px;border-radius:4px}
-        .t-input{width:100%;background:#2a2420;border:1px solid #3d3428;color:#d4c8b8;padding:10px 14px;font-family:monospace;font-size:13px;outline:none;box-sizing:border-box;transition:border-color .2s;border-radius:4px}
+        .t-input{width:100%;background:#2a2420;border:1px solid #6b5d4d;color:#d4c8b8;padding:10px 14px;font-family:monospace;font-size:13px;outline:none;box-sizing:border-box;transition:border-color .2s;border-radius:4px}
         .t-input:focus{border-color:#FFB34766}
         .t-input::placeholder{color:#5a4d3d}
         textarea.t-input{resize:vertical;line-height:1.6}
         input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer}
         input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#d4c8b8;border:3px solid #1a1410;box-shadow:0 0 8px #FFB34744;margin-top:-7px}
         input[type=range]::-webkit-slider-runnable-track{height:4px;background:transparent}
-        .file-tab{padding:8px 14px;font-family:monospace;font-size:11px;cursor:pointer;border:1px solid #2a2420;background:transparent;color:#6b5d4d;transition:all .2s;display:flex;align-items:center;gap:6px;white-space:nowrap;border-radius:4px 4px 0 0}
-        .file-tab.active{background:#221c14;border-color:#3d3428;border-bottom-color:#221c14}
-        .file-tab:hover{color:#d4c8b8;border-color:#3d3428}
-        .view-tab{padding:10px 20px;font-family:monospace;font-size:12px;cursor:pointer;border:none;background:transparent;color:#6b5d4d;transition:all .2s;letter-spacing:1px;border-bottom:2px solid transparent;font-weight:700}
+        .file-tab{padding:8px 14px;font-family:monospace;font-size:11px;cursor:pointer;border:1px solid #2a2420;background:transparent;color:#d4c8b8;transition:all .2s;display:flex;align-items:center;gap:6px;white-space:nowrap;border-radius:4px 4px 0 0}
+        .file-tab.active{background:#221c14;border-color:#6b5d4d;border-bottom-color:#221c14}
+        .file-tab:hover{color:#d4c8b8;border-color:#6b5d4d}
+        .view-tab{padding:10px 20px;font-family:monospace;font-size:12px;cursor:pointer;border:none;background:transparent;color:#d4c8b8;transition:all .2s;letter-spacing:1px;border-bottom:2px solid transparent;font-weight:700}
         .view-tab.active{color:#FFB347;border-bottom-color:#FFB347}
         .view-tab:hover{color:#d4c8b8}
         .dropdown-item{padding:10px 16px;cursor:pointer;transition:background .15s;border-bottom:1px solid #2a2420}
         .dropdown-item:hover{background:#2a2018}
         .dropdown-item:last-child{border-bottom:none}
-        .step-dot{width:10px;height:10px;border-radius:50%;border:2px solid #3d3428;transition:all .3s;cursor:pointer}
+        .step-dot{width:10px;height:10px;border-radius:50%;border:2px solid #6b5d4d;transition:all .3s;cursor:pointer}
         .step-dot.active{background:#FFB347;border-color:#FFB347;box-shadow:0 0 10px #FFB34744}
         .step-dot.done{background:#44ff88;border-color:#44ff88}
         .export-card{padding:16px;border:1px solid #2a2420;border-radius:8px;cursor:pointer;transition:all .2s;background:#221c14}
         .export-card:hover{border-color:#FFB34744;transform:translateY(-2px);box-shadow:0 4px 12px #00000044}
         .export-card.selected{border-color:#FFB347;box-shadow:0 0 16px #FFB34722}
-        ::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:#1a1410}::-webkit-scrollbar-thumb{background:#3d3428;border-radius:3px}
+        ::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:#1a1410}::-webkit-scrollbar-thumb{background:#6b5d4d;border-radius:3px}
       `}</style>
 
       {/* Background particles */}
@@ -2732,7 +2732,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
             backgroundSize: "300% 300%", animation: "shimmer 6s linear infinite",
           }}>TAMAGO.AI</h1>
-          <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d", marginTop: 6, letterSpacing: 3 }}>
+          <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8", marginTop: 6, letterSpacing: 3 }}>
             HATCH · NURTURE · EVOLVE · DEPLOY
           </div>
         </div>
@@ -2752,7 +2752,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         }}>
           <button onClick={() => setMoltbookReady(!moltbookReady)} style={{
             width: 44, height: 24, borderRadius: 12, border: "none", cursor: "pointer",
-            background: moltbookReady ? "#ff6b9d" : "#3d3428", position: "relative", transition: "background .3s",
+            background: moltbookReady ? "#ff6b9d" : "#6b5d4d", position: "relative", transition: "background .3s",
           }}>
             <div style={{
               width: 18, height: 18, borderRadius: "50%", background: "#fff",
@@ -2761,11 +2761,11 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               boxShadow: moltbookReady ? "0 0 8px #ff6b9d88" : "none",
             }} />
           </button>
-          <span style={{ fontFamily: "monospace", fontSize: 12, color: moltbookReady ? "#ff6b9d" : "#6b5d4d", fontWeight: 700, letterSpacing: 1, transition: "color .3s" }}>
+          <span style={{ fontFamily: "monospace", fontSize: 12, color: moltbookReady ? "#ff6b9d" : "#d4c8b8", fontWeight: 700, letterSpacing: 1, transition: "color .3s" }}>
             🦞 MOLTBOOK READY
           </span>
           {moltbookReady && (
-            <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", fontStyle: "italic" }}>
+            <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", fontStyle: "italic" }}>
               Adds social protocol, safety rails, and posting personality
             </span>
           )}
@@ -2773,18 +2773,18 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
 
         {/* ═══ GENERATION MODE ═══ */}
         <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16, justifyContent: "center", flexWrap: "wrap" }}>
-          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 1 }}>GENERATE WITH:</span>
+          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 1 }}>GENERATE WITH:</span>
           <div style={{ display: "flex", background: "#1a1410", borderRadius: 6, border: "1px solid #2a2420", overflow: "hidden" }}>
             <button onClick={() => setGenMode("auto")} style={{
               fontFamily: "monospace", fontSize: 11, padding: "6px 14px", border: "none", cursor: "pointer",
               background: genMode !== "paste" ? "#FFB34733" : "transparent",
-              color: genMode !== "paste" ? "#FFB347" : "#6b5d4d",
+              color: genMode !== "paste" ? "#FFB347" : "#d4c8b8",
               fontWeight: genMode !== "paste" ? 700 : 400, transition: "all .2s",
             }}>⚡ API Key</button>
             <button onClick={() => setGenMode("paste")} style={{
               fontFamily: "monospace", fontSize: 11, padding: "6px 14px", border: "none", cursor: "pointer",
               background: genMode === "paste" ? "#44ff8833" : "transparent",
-              color: genMode === "paste" ? "#44ff88" : "#6b5d4d",
+              color: genMode === "paste" ? "#44ff88" : "#d4c8b8",
               fontWeight: genMode === "paste" ? 700 : 400, transition: "all .2s",
             }}>📋 Your Own LLM</button>
           </div>
@@ -2798,7 +2798,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         {/* ═══ API KEY INPUT ═══ */}
         {genMode !== "paste" && (
           <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 16, justifyContent: "center", flexWrap: "wrap" }}>
-            <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 1 }}>🔑</span>
+            <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 1 }}>🔑</span>
             <div style={{ position: "relative", display: "flex", alignItems: "center" }}>
               <input
                 type={showApiKey ? "text" : "password"}
@@ -2810,14 +2810,14 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               />
               <button
                 onClick={() => setShowApiKey(!showApiKey)}
-                style={{ position: "absolute", right: 6, background: "none", border: "none", cursor: "pointer", fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", padding: "2px 4px" }}
+                style={{ position: "absolute", right: 6, background: "none", border: "none", cursor: "pointer", fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", padding: "2px 4px" }}
               >{showApiKey ? "HIDE" : "SHOW"}</button>
             </div>
             {apiKey.trim() && (
               <span style={{ fontFamily: "monospace", fontSize: 10, color: "#44ff88" }}>✓ Key set</span>
             )}
             {!apiKey.trim() && (
-              <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", fontStyle: "italic" }}>
+              <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", fontStyle: "italic" }}>
                 <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer" style={{ color: "#FFB347", textDecoration: "none" }}>Get a key</a> · stored locally only
               </span>
             )}
@@ -2837,7 +2837,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             {showDropdown && (
               <div style={{
                 position: "absolute", top: "calc(100% + 8px)", left: "50%", transform: "translateX(-50%)",
-                width: 360, maxHeight: 420, background: "#221c14", border: "1px solid #3d3428",
+                width: 360, maxHeight: 420, background: "#221c14", border: "1px solid #6b5d4d",
                 overflow: "hidden", zIndex: 100, boxShadow: "0 20px 60px rgba(0,0,0,.6)", borderRadius: 8,
               }}>
                 <div style={{ padding: "10px 12px", borderBottom: "1px solid #2a2420" }}>
@@ -2850,14 +2850,14 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                   {filteredFigures.map(f => (
                     <div key={f.name} className="dropdown-item" onClick={() => handleHistorical(f)}>
                       <div style={{ fontFamily: "monospace", fontSize: 12, color: "#ff6b9d", fontWeight: 600 }}>{f.name}</div>
-                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", marginTop: 2 }}>{f.era} · {f.domain}</div>
+                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", marginTop: 2 }}>{f.era} · {f.domain}</div>
                     </div>
                   ))}
                   {searchTerm.trim().length >= 2 && (
                     <div className="dropdown-item" onClick={() => handleCustomPerson(searchTerm.trim(), customContext.trim())}
-                      style={{ background: "#2a2018", borderTop: "1px solid #3d342822" }}>
+                      style={{ background: "#2a2018", borderTop: "1px solid #6b5d4d22" }}>
                       <div style={{ fontFamily: "monospace", fontSize: 12, color: "#FFB347", fontWeight: 700 }}>⚡ Generate for "{searchTerm.trim()}"</div>
-                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", marginTop: 2 }}>
+                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", marginTop: 2 }}>
                         {customContext.trim() ? `Context: ${customContext.trim()}` : "Create a personality for any person"}
                       </div>
                     </div>
@@ -2880,7 +2880,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
 
         {/* ═══ LIBRARY ═══ */}
         {showLibrary && savedProfiles.length > 0 && (
-          <div style={{ border: "1px solid #3d3428", background: "#221c14", marginBottom: 24, borderRadius: 8, animation: "fadeUp .3s ease forwards", overflow: "hidden" }}>
+          <div style={{ border: "1px solid #6b5d4d", background: "#221c14", marginBottom: 24, borderRadius: 8, animation: "fadeUp .3s ease forwards", overflow: "hidden" }}>
             <div style={{ padding: "14px 20px", borderBottom: "1px solid #2a2420", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
               <span style={{ fontFamily: "monospace", fontSize: 13, color: "#6bc5f7", fontWeight: 700, letterSpacing: 2 }}>📂 SAVED PROFILES</span>
               <button className="t-btn sm" onClick={() => setShowLibrary(false)}>✕</button>
@@ -2893,7 +2893,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                       <span style={{ fontSize: 20 }}>{d.profile.emoji}</span>
                       <span style={{ fontFamily: "monospace", fontSize: 13, color: "#d4c8b8", fontWeight: 700 }}>{d.name}</span>
                     </div>
-                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", marginTop: 3 }}>
+                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", marginTop: 3 }}>
                       {d.profile.name} · {d.profile.creature} · {d.savedAt}{d.moltbookReady ? " · 🦞" : ""}{d.rebirthCount > 0 ? ` · 🔄${d.rebirthCount}` : ""}
                     </div>
                   </div>
@@ -2911,9 +2911,9 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         {showSaveModal && (
           <div style={{ position: "fixed", top: 0, left: 0, right: 0, bottom: 0, background: "rgba(0,0,0,.7)", zIndex: 200, display: "flex", alignItems: "center", justifyContent: "center", padding: 20 }}
             onClick={(e) => { if (e.target === e.currentTarget) setShowSaveModal(false); }}>
-            <div style={{ background: "#221c14", border: "1px solid #3d3428", padding: 28, maxWidth: 420, width: "100%", borderRadius: 10, animation: "fadeUp .3s ease" }}>
+            <div style={{ background: "#221c14", border: "1px solid #6b5d4d", padding: 28, maxWidth: 420, width: "100%", borderRadius: 10, animation: "fadeUp .3s ease" }}>
               <div style={{ fontFamily: "monospace", fontSize: 14, fontWeight: 700, color: "#FFB347", letterSpacing: 2, marginBottom: 6 }}>💾 SAVE PROFILE</div>
-              <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d", marginBottom: 18 }}>
+              <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8", marginBottom: 18 }}>
                 Save "{profile?.name}" as a named profile
               </div>
               <input className="t-input" placeholder='e.g. "Evil Elon", "Chill Einstein"' value={saveName} onChange={e => setSaveName(e.target.value)} autoFocus
@@ -2933,7 +2933,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               <div style={{ textAlign: "center", marginBottom: 16 }}>
                 <div style={{ fontSize: 36, marginBottom: 8 }}>🥚 → 📋 → 🤖 → 📋 → 🥚</div>
                 <div style={{ fontFamily: "monospace", fontSize: 14, fontWeight: 700, color: "#44ff88", letterSpacing: 2 }}>HATCH WITH YOUR OWN LLM</div>
-                <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d", marginTop: 6, lineHeight: 1.6 }}>
+                <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8", marginTop: 6, lineHeight: 1.6 }}>
                   No API key needed. Your ChatGPT / Claude / Gemini does the work.
                 </div>
               </div>
@@ -2944,7 +2944,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                   STEP 1: Copy this prompt
                 </div>
                 <div style={{ position: "relative" }}>
-                  <pre style={{ padding: 14, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6, fontFamily: "monospace", fontSize: 10, lineHeight: 1.5, color: "#9a8b7d", maxHeight: 150, overflowY: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>
+                  <pre style={{ padding: 14, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6, fontFamily: "monospace", fontSize: 10, lineHeight: 1.5, color: "#d4c8b8", maxHeight: 150, overflowY: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>
                     {pendingPrompt}
                   </pre>
                   <button className="t-btn sm green" onClick={() => navigator.clipboard.writeText(pendingPrompt)}
@@ -2959,7 +2959,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 <div style={{ fontFamily: "monospace", fontSize: 11, fontWeight: 700, color: "#FFB347", marginBottom: 8, letterSpacing: 1 }}>
                   STEP 2: Paste it into your LLM
                 </div>
-                <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", lineHeight: 1.6, padding: "10px 14px", background: "#1a1410", borderRadius: 6, border: "1px solid #2a2420" }}>
+                <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", lineHeight: 1.6, padding: "10px 14px", background: "#1a1410", borderRadius: 6, border: "1px solid #2a2420" }}>
                   Open any of these and paste the prompt:
                   <div style={{ marginTop: 8, display: "flex", gap: 8, flexWrap: "wrap" }}>
                     {[
@@ -3019,7 +3019,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 <br />
                 <span style={{ color: "#ff6b9d" }}>✕ Shed:</span> Identity, Soul, Agents, Heartbeat, Bootstrap
                 {pastLives.length > 0 && (
-                  <><br /><br /><span style={{ color: "#6b5d4d" }}>This will be rebirth #{rebirthCount + 1}</span></>
+                  <><br /><br /><span style={{ color: "#d4c8b8" }}>This will be rebirth #{rebirthCount + 1}</span></>
                 )}
               </div>
               <div style={{ display: "flex", gap: 10, justifyContent: "center" }}>
@@ -3057,7 +3057,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 ))}
               </div>
               <button className="t-btn sm" onClick={() => { setShowPWYW(false); setPwywDismissed(true); }}
-                style={{ color: "#3d3428", fontSize: 10 }}>
+                style={{ color: "#6b5d4d", fontSize: 10 }}>
                 No thanks — keep hatching
               </button>
             </div>
@@ -3070,7 +3070,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             <div style={{ padding: "16px 20px", borderBottom: "1px solid #2a2420", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10 }}>
               <div>
                 <div style={{ fontFamily: "monospace", fontSize: 15, fontWeight: 700, color: "#a855f7", letterSpacing: 2 }}>🎨 CUSTOM EGG</div>
-                <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d", marginTop: 3 }}>Step {wizardStep + 1}: {WIZARD_STEPS[wizardStep].title}</div>
+                <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8", marginTop: 3 }}>Step {wizardStep + 1}: {WIZARD_STEPS[wizardStep].title}</div>
               </div>
               <button className="t-btn sm" onClick={() => setShowWizard(false)}>✕</button>
             </div>
@@ -3079,7 +3079,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               {WIZARD_STEPS.map((s, i) => (
                 <div key={i} style={{ display: "flex", alignItems: "center", gap: 6, cursor: "pointer" }} onClick={() => setWizardStep(i)}>
                   <div className={`step-dot ${i === wizardStep ? "active" : i < wizardStep ? "done" : ""}`} />
-                  <span style={{ fontFamily: "monospace", fontSize: 10, color: i === wizardStep ? "#FFB347" : i < wizardStep ? "#44ff88" : "#4a3d2d", letterSpacing: 1 }}>{s.title}</span>
+                  <span style={{ fontFamily: "monospace", fontSize: 10, color: i === wizardStep ? "#FFB347" : i < wizardStep ? "#44ff88" : "#9a8b7d", letterSpacing: 1 }}>{s.title}</span>
                 </div>
               ))}
             </div>
@@ -3088,25 +3088,25 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               {/* Step 0: Identity */}
               {wizardStep === 0 && (
                 <div style={{ animation: "fadeUp .3s ease" }}>
-                  <p style={{ fontSize: 15, color: "#9a8b7d", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
+                  <p style={{ fontSize: 15, color: "#d4c8b8", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
                     Define the basics. All fields are optional — leave blank for creative generation.
                   </p>
                   <div style={{ display: "grid", gap: 14 }}>
                     <div>
-                      <label style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, display: "block", marginBottom: 5 }}>NAME</label>
+                      <label style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, display: "block", marginBottom: 5 }}>NAME</label>
                       <input className="t-input" placeholder='e.g. "Rufio", "The Oracle", "Dr. Vex"' value={customId.name} onChange={e => setCustomId({ ...customId, name: e.target.value })} />
                     </div>
                     <div>
-                      <label style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, display: "block", marginBottom: 5 }}>CREATURE TYPE</label>
+                      <label style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, display: "block", marginBottom: 5 }}>CREATURE TYPE</label>
                       <input className="t-input" placeholder='e.g. "Ghost in the machine", "Digital familiar"' value={customId.creature} onChange={e => setCustomId({ ...customId, creature: e.target.value })} />
                     </div>
                     <div style={{ display: "grid", gridTemplateColumns: "1fr 2fr", gap: 14 }}>
                       <div>
-                        <label style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, display: "block", marginBottom: 5 }}>EMOJI</label>
+                        <label style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, display: "block", marginBottom: 5 }}>EMOJI</label>
                         <input className="t-input" style={{ fontSize: 24, textAlign: "center", padding: "6px" }} value={customId.emoji} onChange={e => setCustomId({ ...customId, emoji: e.target.value })} maxLength={2} />
                       </div>
                       <div>
-                        <label style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, display: "block", marginBottom: 5 }}>VIBE KEYWORDS</label>
+                        <label style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, display: "block", marginBottom: 5 }}>VIBE KEYWORDS</label>
                         <input className="t-input" placeholder='e.g. "sharp, warm, slightly sarcastic"' value={customId.vibe} onChange={e => setCustomId({ ...customId, vibe: e.target.value })} />
                       </div>
                     </div>
@@ -3117,7 +3117,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               {/* Step 1: Spectrums */}
               {wizardStep === 1 && (
                 <div style={{ animation: "fadeUp .3s ease" }}>
-                  <p style={{ fontSize: 15, color: "#9a8b7d", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
+                  <p style={{ fontSize: 15, color: "#d4c8b8", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
                     Dial in the personality. Each slider is a spectrum — push to extremes for a stronger personality.
                   </p>
                   {SPECTRUMS.map(s => (
@@ -3132,7 +3132,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               {/* Step 2: Stats */}
               {wizardStep === 2 && (
                 <div style={{ animation: "fadeUp .3s ease" }}>
-                  <p style={{ fontSize: 15, color: "#9a8b7d", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
+                  <p style={{ fontSize: 15, color: "#d4c8b8", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
                     Set attribute levels. These shape the agent's capabilities and approach.
                   </p>
                   <div style={{ padding: 16, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6 }}>
@@ -3148,7 +3148,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
               {/* Step 3: Soul */}
               {wizardStep === 3 && (
                 <div style={{ animation: "fadeUp .3s ease" }}>
-                  <p style={{ fontSize: 15, color: "#9a8b7d", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
+                  <p style={{ fontSize: 15, color: "#d4c8b8", marginTop: 0, marginBottom: 20, lineHeight: 1.6 }}>
                     Answer as many or as few as you like. Blank fields will be filled creatively.
                   </p>
                   <div style={{ display: "grid", gap: 16 }}>
@@ -3177,10 +3177,10 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
 
         {/* ═══ LOADING ═══ */}
         {loading && (
-          <div style={{ textAlign: "center", padding: 50, border: "1px solid #3d3428", background: "#221c14", borderRadius: 8, animation: "glowPulse 2s ease-in-out infinite" }}>
+          <div style={{ textAlign: "center", padding: 50, border: "1px solid #6b5d4d", background: "#221c14", borderRadius: 8, animation: "glowPulse 2s ease-in-out infinite" }}>
             <div style={{ fontSize: 48, marginBottom: 16, animation: "crackShake 0.5s ease-in-out infinite" }}>🥚</div>
             <div style={{ fontFamily: "monospace", fontSize: 14, color: "#FFB347", letterSpacing: 3, marginBottom: 12 }}>INCUBATING...</div>
-            <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d" }}>
+            <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8" }}>
               Generating {FILE_ORDER.length} personality files{moltbookReady ? " + Moltbook social protocol" : ""}<span style={{ animation: "blink 1s infinite" }}>▊</span>
             </div>
             <div style={{ marginTop: 20, height: 3, background: "#2a2420", borderRadius: 2, overflow: "hidden" }}>
@@ -3200,7 +3200,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         {files && !loading && (
           <div style={{ animation: "fadeUp .5s ease forwards" }}>
             {/* Identity banner */}
-            <div style={{ padding: "18px 20px", border: "1px solid #3d3428", background: "#221c14", marginBottom: 0, borderRadius: "8px 8px 0 0", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
+            <div style={{ padding: "18px 20px", border: "1px solid #6b5d4d", background: "#221c14", marginBottom: 0, borderRadius: "8px 8px 0 0", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
                 <EggVisual stage={eggStage} palette={eggPalette} size={48} />
                 <div>
@@ -3208,7 +3208,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                     <span style={{ fontSize: 24 }}>{profile?.emoji}</span>
                     <span style={{ fontFamily: "monospace", fontSize: 20, fontWeight: 900, color: "#d4c8b8", letterSpacing: 2 }}>{profile?.name}</span>
                   </div>
-                  <div style={{ fontFamily: "monospace", fontSize: 11, color: "#6b5d4d" }}>
+                  <div style={{ fontFamily: "monospace", fontSize: 11, color: "#d4c8b8" }}>
                     {profile?.creature} · {profile?.vibe}
                     {moltbookReady && <span style={{ marginLeft: 8, color: "#ff6b9d", fontWeight: 700 }}>🦞 MOLTBOOK</span>}
                   </div>
@@ -3219,14 +3219,14 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 <button className="t-btn sm" onClick={() => setShowRebirthConfirm(true)} style={{ color: "#ff6b9d" }}>🔄 REBIRTH</button>
               </div>
               {pastLives.length > 0 && (
-                <div style={{ fontFamily: "monospace", fontSize: 9, color: "#3d3428", marginTop: 4, letterSpacing: 1 }}>
+                <div style={{ fontFamily: "monospace", fontSize: 9, color: "#6b5d4d", marginTop: 4, letterSpacing: 1 }}>
                   LINEAGE: {pastLives.map(l => `${l.emoji || "🥚"} ${l.name}`).join(" → ")} → {profile?.emoji} {profile?.name}
                 </div>
               )}
             </div>
 
             {/* View tabs */}
-            <div style={{ display: "flex", borderBottom: "1px solid #3d3428", background: "#1e1810", paddingLeft: 8 }}>
+            <div style={{ display: "flex", borderBottom: "1px solid #6b5d4d", background: "#1e1810", paddingLeft: 8 }}>
               <button className={`view-tab ${activeView === "files" ? "active" : ""}`} onClick={() => setActiveView("files")}>📄 FILES</button>
               <button className={`view-tab ${activeView === "mood" ? "active" : ""}`} onClick={() => setActiveView("mood")}>🥚 MOOD</button>
               <button className={`view-tab ${activeView === "export" ? "active" : ""}`} onClick={() => setActiveView("export")}>📦 EXPORT</button>
@@ -3266,10 +3266,10 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 <div style={{ border: "1px solid #2a2420", borderTop: "none", background: "#221c14" }}>
                   <div style={{ padding: "10px 16px", borderBottom: "1px solid #2a2420", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 }}>
                     <div>
-                      <span style={{ fontFamily: "monospace", fontSize: 12, color: (FILE_COLORS[selectedFile] || MEMORY_FILE_COLORS[selectedFile] || "#6b5d4d"), fontWeight: 700 }}>
+                      <span style={{ fontFamily: "monospace", fontSize: 12, color: (FILE_COLORS[selectedFile] || MEMORY_FILE_COLORS[selectedFile] || "#d4c8b8"), fontWeight: 700 }}>
                         {(FILE_ICONS[selectedFile] || MEMORY_FILE_ICONS[selectedFile] || "📄")} {selectedFile}
                       </span>
-                      <span style={{ fontFamily: "monospace", fontSize: 10, color: "#4a3d2d", marginLeft: 10 }}>
+                      <span style={{ fontFamily: "monospace", fontSize: 10, color: "#9a8b7d", marginLeft: 10 }}>
                         {FILE_DESC[selectedFile] || MEMORY_FILE_DESC[selectedFile] || ""}
                       </span>
                     </div>
@@ -3290,7 +3290,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                   </div>
                   {editingFile === selectedFile ? (
                     <textarea value={files[selectedFile]} onChange={e => setFiles(prev => ({ ...prev, [selectedFile]: e.target.value }))}
-                      style={{ width: "100%", minHeight: 400, maxHeight: 500, padding: 20, margin: 0, fontFamily: "monospace", fontSize: 13, lineHeight: 1.7, color: "#d4c8b8", background: "#221c14", border: "none", outline: "none", resize: "vertical", boxSizing: "border-box", borderLeft: `3px solid ${(FILE_COLORS[selectedFile] || MEMORY_FILE_COLORS[selectedFile] || "#6b5d4d")}44` }}
+                      style={{ width: "100%", minHeight: 400, maxHeight: 500, padding: 20, margin: 0, fontFamily: "monospace", fontSize: 13, lineHeight: 1.7, color: "#d4c8b8", background: "#221c14", border: "none", outline: "none", resize: "vertical", boxSizing: "border-box", borderLeft: `3px solid ${(FILE_COLORS[selectedFile] || MEMORY_FILE_COLORS[selectedFile] || "#d4c8b8")}44` }}
                     />
                   ) : (
                     <pre style={{ padding: 20, margin: 0, fontFamily: "monospace", fontSize: 13, lineHeight: 1.7, color: "#a09080", overflowX: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word", maxHeight: 500, overflowY: "auto" }}>
@@ -3307,38 +3307,38 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                         style={{ padding: "8px 12px", border: `1px solid ${selectedFile === f ? FILE_COLORS[f] + "44" : "#2a2420"}`, background: selectedFile === f ? "#221c14" : "transparent", cursor: "pointer", transition: "all .2s", borderRadius: 4 }}>
                         <div style={{ display: "flex", alignItems: "center", gap: 5 }}>
                           <span style={{ fontSize: 11 }}>{FILE_ICONS[f]}</span>
-                          <span style={{ fontFamily: "monospace", fontSize: 10, color: selectedFile === f ? FILE_COLORS[f] : "#6b5d4d", fontWeight: 600 }}>{f}</span>
+                          <span style={{ fontFamily: "monospace", fontSize: 10, color: selectedFile === f ? FILE_COLORS[f] : "#d4c8b8", fontWeight: 600 }}>{f}</span>
                         </div>
                       </div>
                     ))}
                   </div>
                   {/* Memory system files */}
                   <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid #2a242044" }}>
-                    <div style={{ fontFamily: "monospace", fontSize: 9, color: "#4a3d2d", letterSpacing: 2, marginBottom: 8, fontWeight: 700 }}>📁 MEMORY SYSTEM</div>
+                    <div style={{ fontFamily: "monospace", fontSize: 9, color: "#9a8b7d", letterSpacing: 2, marginBottom: 8, fontWeight: 700 }}>📁 MEMORY SYSTEM</div>
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(180px,1fr))", gap: 6 }}>
                       {MEMORY_FILE_ORDER.map(f => (
                         <div key={f} onClick={() => { setSelectedFile(f); setEditingFile(null); }}
                           style={{ padding: "8px 12px", border: `1px solid ${selectedFile === f ? MEMORY_FILE_COLORS[f] + "44" : "#2a2420"}`, background: selectedFile === f ? "#221c14" : "transparent", cursor: "pointer", transition: "all .2s", borderRadius: 4 }}>
                           <div style={{ display: "flex", alignItems: "center", gap: 5 }}>
                             <span style={{ fontSize: 11 }}>{MEMORY_FILE_ICONS[f]}</span>
-                            <span style={{ fontFamily: "monospace", fontSize: 10, color: selectedFile === f ? MEMORY_FILE_COLORS[f] : "#6b5d4d", fontWeight: 600 }}>{f.split("/").pop()}</span>
+                            <span style={{ fontFamily: "monospace", fontSize: 10, color: selectedFile === f ? MEMORY_FILE_COLORS[f] : "#d4c8b8", fontWeight: 600 }}>{f.split("/").pop()}</span>
                           </div>
-                          <div style={{ fontFamily: "monospace", fontSize: 8, color: "#3d342844", marginTop: 2 }}>{f.split("/").slice(0, -1).join("/")}/</div>
+                          <div style={{ fontFamily: "monospace", fontSize: 8, color: "#6b5d4d44", marginTop: 2 }}>{f.split("/").slice(0, -1).join("/")}/</div>
                         </div>
                       ))}
                       <div style={{ padding: "8px 12px", border: "1px solid #2a2420", borderRadius: 4, opacity: 0.4 }}>
                         <div style={{ display: "flex", alignItems: "center", gap: 5 }}>
                           <span style={{ fontSize: 11 }}>📜</span>
-                          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", fontWeight: 600 }}>SCHEMA.md</span>
+                          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", fontWeight: 600 }}>SCHEMA.md</span>
                         </div>
-                        <div style={{ fontFamily: "monospace", fontSize: 8, color: "#3d342844", marginTop: 2 }}>memory/_meta/ · in ZIP</div>
+                        <div style={{ fontFamily: "monospace", fontSize: 8, color: "#6b5d4d44", marginTop: 2 }}>memory/_meta/ · in ZIP</div>
                       </div>
                       <div style={{ padding: "8px 12px", border: "1px solid #2a2420", borderRadius: 4, opacity: 0.4 }}>
                         <div style={{ display: "flex", alignItems: "center", gap: 5 }}>
                           <span style={{ fontSize: 11 }}>🧭</span>
-                          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", fontWeight: 600 }}>RETRIEVAL.md</span>
+                          <span style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", fontWeight: 600 }}>RETRIEVAL.md</span>
                         </div>
-                        <div style={{ fontFamily: "monospace", fontSize: 8, color: "#3d342844", marginTop: 2 }}>memory/_meta/ · in ZIP</div>
+                        <div style={{ fontFamily: "monospace", fontSize: 8, color: "#6b5d4d44", marginTop: 2 }}>memory/_meta/ · in ZIP</div>
                       </div>
                     </div>
                   </div>
@@ -3353,10 +3353,10 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                   <EggVisual stage={eggStage} palette={eggPalette} size={72} animate />
                   <div>
                     <div style={{ fontFamily: "monospace", fontSize: 16, color: "#FFB347", fontWeight: 700, letterSpacing: 1 }}>{moodStatus}</div>
-                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#6b5d4d", marginTop: 4, fontStyle: "italic" }}>
+                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#d4c8b8", marginTop: 4, fontStyle: "italic" }}>
                       "{profile?.mood_status_quote || "Ready to explore."}"
                     </div>
-                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#4a3d2d", marginTop: 6 }}>
+                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#9a8b7d", marginTop: 6 }}>
                       Session mood · resets on refresh (connect via MCP for persistence)
                     </div>
                   </div>
@@ -3372,14 +3372,14 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
 
                 {profile?.mood_baseline && (
                   <div style={{ marginTop: 20, padding: 16, background: "#1a1410", borderRadius: 6, border: "1px solid #2a2420" }}>
-                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, marginBottom: 8 }}>PERSONALITY BASELINE</div>
-                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#9a8b7d", lineHeight: 1.6 }}>{profile.mood_baseline}</div>
+                    <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, marginBottom: 8 }}>PERSONALITY BASELINE</div>
+                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#d4c8b8", lineHeight: 1.6 }}>{profile.mood_baseline}</div>
                   </div>
                 )}
 
                 {/* Quick mood buttons */}
                 <div style={{ marginTop: 20, display: "flex", gap: 8, flexWrap: "wrap" }}>
-                  <span style={{ fontFamily: "monospace", fontSize: 10, color: "#4a3d2d", letterSpacing: 2, paddingTop: 8 }}>POKE:</span>
+                  <span style={{ fontFamily: "monospace", fontSize: 10, color: "#9a8b7d", letterSpacing: 2, paddingTop: 8 }}>POKE:</span>
                   {[
                     { label: "☕ Coffee", effect: () => setMood(m => ({ ...m, energy: Math.min(100, m.energy + 15) })) },
                     { label: "👋 Say Hi", effect: () => { setMood(m => ({ ...m, social: Math.min(100, m.social + 20), happiness: Math.min(100, m.happiness + 5) })); setMoodStatus("Social & Happy"); } },
@@ -3396,7 +3396,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             {/* ── EXPORT VIEW ── */}
             {activeView === "export" && (
               <div style={{ border: "1px solid #2a2420", borderTop: "none", background: "#221c14", padding: 24 }}>
-                <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2, marginBottom: 16 }}>CHOOSE EXPORT FORMAT</div>
+                <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2, marginBottom: 16 }}>CHOOSE EXPORT FORMAT</div>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(160px,1fr))", gap: 10, marginBottom: 20 }}>
                   {EXPORT_FORMATS.map(fmt => (
                     <div key={fmt.id} className={`export-card ${selectedExport === fmt.id ? "selected" : ""}`}
@@ -3407,7 +3407,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                       }}>
                       <div style={{ fontSize: 24, marginBottom: 6 }}>{fmt.icon}</div>
                       <div style={{ fontFamily: "monospace", fontSize: 12, color: "#d4c8b8", fontWeight: 700 }}>{fmt.name}</div>
-                      <div style={{ fontFamily: "monospace", fontSize: 9, color: "#6b5d4d", marginTop: 3 }}>{fmt.desc}</div>
+                      <div style={{ fontFamily: "monospace", fontSize: 9, color: "#d4c8b8", marginTop: 3 }}>{fmt.desc}</div>
                     </div>
                   ))}
                 </div>
@@ -3416,24 +3416,24 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                 {selectedExport !== "openclaw" && exportPreview && (
                   <div style={{ marginBottom: 16 }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2 }}>PREVIEW</div>
+                      <div style={{ fontFamily: "monospace", fontSize: 10, color: "#d4c8b8", letterSpacing: 2 }}>PREVIEW</div>
                       <button className="t-btn sm" onClick={() => { navigator.clipboard.writeText(exportPreview); }}
                         style={{ fontSize: 10, padding: "4px 10px" }}>📋 COPY</button>
                     </div>
-                    <pre style={{ padding: 16, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6, fontFamily: "monospace", fontSize: 11, lineHeight: 1.6, color: "#9a8b7d", maxHeight: 300, overflowY: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>
+                    <pre style={{ padding: 16, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6, fontFamily: "monospace", fontSize: 11, lineHeight: 1.6, color: "#d4c8b8", maxHeight: 300, overflowY: "auto", whiteSpace: "pre-wrap", wordBreak: "break-word" }}>
                       {exportPreview}
                     </pre>
                   </div>
                 )}
                 {selectedExport === "openclaw" && (
                   <div style={{ padding: 16, background: "#1a1410", border: "1px solid #2a2420", borderRadius: 6, marginBottom: 16 }}>
-                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#9a8b7d", lineHeight: 1.6 }}>
+                    <div style={{ fontFamily: "monospace", fontSize: 12, color: "#d4c8b8", lineHeight: 1.6 }}>
                       Downloads a ZIP with {FILE_ORDER.length} personality files + full memory system seed (SCHEMA.md, RETRIEVAL.md, MAP.md, pending.md) ready for <span style={{ color: "#FFB347" }}>~/.openclaw/workspace/</span>
                     </div>
-                    <div style={{ marginTop: 10, fontFamily: "monospace", fontSize: 10, color: "#6b5d4d" }}>
+                    <div style={{ marginTop: 10, fontFamily: "monospace", fontSize: 10, color: "#d4c8b8" }}>
                       {FILE_ORDER.map(f => `📄 ${f}`).join("  ·  ")}
                     </div>
-                    <div style={{ marginTop: 6, fontFamily: "monospace", fontSize: 10, color: "#6b5d4d" }}>
+                    <div style={{ marginTop: 6, fontFamily: "monospace", fontSize: 10, color: "#d4c8b8" }}>
                       📁 memory/ — MEMORY.md · _meta/SCHEMA.md · _meta/RETRIEVAL.md · _meta/MAP.md · scratch/pending.md
                     </div>
                   </div>
@@ -3447,7 +3447,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
                       <div style={{ fontFamily: "monospace", fontSize: 10, color: "#44ff88", letterSpacing: 2, marginBottom: 10 }}>
                         📋 HOW TO INSTALL IN {fmt.name.toUpperCase()}
                       </div>
-                      <pre style={{ fontFamily: "monospace", fontSize: 11, lineHeight: 1.8, color: "#9a8b7d", whiteSpace: "pre-wrap", margin: 0 }}>
+                      <pre style={{ fontFamily: "monospace", fontSize: 11, lineHeight: 1.8, color: "#d4c8b8", whiteSpace: "pre-wrap", margin: 0 }}>
 {fmt.guide}
                       </pre>
                     </div>
@@ -3479,21 +3479,21 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         {!files && !loading && !error && !showWizard && (
           <div style={{ textAlign: "center", padding: "60px 20px", border: "1px dashed #2a2420", borderRadius: 8 }}>
             <div style={{ fontSize: 56, marginBottom: 16, animation: "eggFloat 4s ease-in-out infinite" }}>🥚</div>
-            <div style={{ fontFamily: "monospace", fontSize: 14, color: "#6b5d4d", letterSpacing: 3 }}>READY TO HATCH</div>
-            <div style={{ fontFamily: "monospace", fontSize: 11, color: "#4a3d2d", marginTop: 8, lineHeight: 1.6 }}>
+            <div style={{ fontFamily: "monospace", fontSize: 14, color: "#d4c8b8", letterSpacing: 3 }}>READY TO HATCH</div>
+            <div style={{ fontFamily: "monospace", fontSize: 11, color: "#9a8b7d", marginTop: 8, lineHeight: 1.6 }}>
               Choose a generation mode above to create your AI personality
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, auto)", justifyContent: "center", gap: 10, marginTop: 28 }}>
               {FILE_ORDER.map(f => (
-                <span key={f} style={{ fontFamily: "monospace", fontSize: 12, fontWeight: 600, color: "#d4c8b8", padding: "8px 16px", border: "1px solid #3d3428", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#221c14" }}>
+                <span key={f} style={{ fontFamily: "monospace", fontSize: 12, fontWeight: 600, color: "#d4c8b8", padding: "8px 16px", border: "1px solid #6b5d4d", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#221c14" }}>
                   <span style={{ color: FILE_COLORS[f], fontSize: 10 }}>●</span>{f}
                 </span>
               ))}
             </div>
-            <div style={{ fontFamily: "monospace", fontSize: 9, color: "#3d3428", letterSpacing: 2, marginTop: 16, fontWeight: 700 }}>+ MEMORY SYSTEM</div>
+            <div style={{ fontFamily: "monospace", fontSize: 9, color: "#6b5d4d", letterSpacing: 2, marginTop: 16, fontWeight: 700 }}>+ MEMORY SYSTEM</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, auto)", justifyContent: "center", gap: 10, marginTop: 8 }}>
               {["MEMORY.md", "MAP.md", "SCHEMA.md", "RETRIEVAL.md", "pending.md"].map(f => (
-                <span key={f} style={{ fontFamily: "monospace", fontSize: 10, fontWeight: 600, color: "#9a8b7d", padding: "6px 12px", border: "1px dashed #3d3428", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#1a1410" }}>
+                <span key={f} style={{ fontFamily: "monospace", fontSize: 10, fontWeight: 600, color: "#d4c8b8", padding: "6px 12px", border: "1px dashed #6b5d4d", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#1a1410" }}>
                   <span style={{ color: "#44ff88", fontSize: 8 }}>●</span>memory/{f}
                 </span>
               ))}
@@ -3502,7 +3502,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
         )}
 
         {/* ═══ FOOTER ═══ */}
-        <div style={{ textAlign: "center", marginTop: 36, fontFamily: "monospace", fontSize: 10, color: "#3a2d20", letterSpacing: 2 }}>
+        <div style={{ textAlign: "center", marginTop: 36, fontFamily: "monospace", fontSize: 10, color: "#6b5d4d", letterSpacing: 2 }}>
           TAMAGO.AI FOR OPENCLAW AGENTS · ARE YOU FEELING IT?
         </div>
       </div>
