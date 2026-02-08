@@ -3485,7 +3485,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, auto)", justifyContent: "center", gap: 10, marginTop: 28 }}>
               {FILE_ORDER.map(f => (
-                <span key={f} style={{ fontFamily: "monospace", fontSize: 12, fontWeight: 600, color: "#6b5d4d", padding: "8px 16px", border: "1px solid #2a2420", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#1a141066" }}>
+                <span key={f} style={{ fontFamily: "monospace", fontSize: 12, fontWeight: 600, color: "#d4c8b8", padding: "8px 16px", border: "1px solid #3d3428", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#221c14" }}>
                   <span style={{ color: FILE_COLORS[f], fontSize: 10 }}>●</span>{f}
                 </span>
               ))}
@@ -3493,7 +3493,7 @@ ${allLives.length > 1 ? `\nLineage: ${allLives.map(l => `${l.emoji || "🥚"} ${
             <div style={{ fontFamily: "monospace", fontSize: 9, color: "#3d3428", letterSpacing: 2, marginTop: 16, fontWeight: 700 }}>+ MEMORY SYSTEM</div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, auto)", justifyContent: "center", gap: 10, marginTop: 8 }}>
               {["MEMORY.md", "MAP.md", "SCHEMA.md", "RETRIEVAL.md", "pending.md"].map(f => (
-                <span key={f} style={{ fontFamily: "monospace", fontSize: 10, fontWeight: 600, color: "#4a3d2d", padding: "6px 12px", border: "1px dashed #2a2420", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#1a141033" }}>
+                <span key={f} style={{ fontFamily: "monospace", fontSize: 10, fontWeight: 600, color: "#9a8b7d", padding: "6px 12px", border: "1px dashed #3d3428", borderRadius: 6, display: "flex", alignItems: "center", gap: 6, background: "#1a1410" }}>
                   <span style={{ color: "#44ff88", fontSize: 8 }}>●</span>memory/{f}
                 </span>
               ))}
